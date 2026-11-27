@@ -408,10 +408,11 @@ Em uma possível evolução do projeto:
 
 ## 👨‍💻 Equipe de desenvolvimento
 
-- [Nome completo do integrante 1]
-- [Nome completo do integrante 2]
-- [Nome completo do integrante 3]
-- [Adicionar os demais integrantes, se aplicável]
+- [Pedro Henrique Casado Pacheco]
+- [João Victor de Lima Aires]
+- [Jeremias Tavares do Nascimento]
+- [Antônio Garcia de Medeiros Neto]
+- [Gabriel Nascimento Serra]
 
 ## 🎓 Finalidade acadêmica
 
