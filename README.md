@@ -299,16 +299,8 @@ Os estados complementares permitem representar resultados de operações, mensag
 
 ### Arquivo principal
 
-[Acessar PetGo no Figma](https://www.figma.com/design/Tx6CN6BzyESDuAETHXmAOX?node-id=5-3)
+[Acessar PetGo no Figma]([https://www.figma.com/design/Tx6CN6BzyESDuAETHXmAOX?node-id=5-3](https://www.figma.com/design/Tx6CN6BzyESDuAETHXmAOX/PetGo-%E2%80%94-MVP-%7C-UC-NEST-2026.2?node-id=0-1&t=52VwcWLnSlV6m7Om-1))
 
-### Principais módulos
-
-- [Login e acesso aos quatro perfis](https://www.figma.com/design/Tx6CN6BzyESDuAETHXmAOX?node-id=5-3)
-- [PetGo Marketplace — Tutor](https://www.figma.com/design/Tx6CN6BzyESDuAETHXmAOX?node-id=6-93)
-- [PetGo Seller — Lojista](https://www.figma.com/design/Tx6CN6BzyESDuAETHXmAOX?node-id=7-206)
-- [PetGo Driver — Entregador](https://www.figma.com/design/Tx6CN6BzyESDuAETHXmAOX?node-id=92-3262)
-- [PetGo Admin — Administrador](https://www.figma.com/design/Tx6CN6BzyESDuAETHXmAOX?node-id=8-330)
-- [Métodos de pagamento](https://www.figma.com/design/Tx6CN6BzyESDuAETHXmAOX?node-id=119-4158)
 
 ## ▶️ Como utilizar
 
