@@ -301,6 +301,8 @@ Os estados complementares permitem representar resultados de operações, mensag
 
 [Acessar PetGo no Figma](https://www.figma.com/design/Tx6CN6BzyESDuAETHXmAOX?node-id=5-3)
 
+https://1drv.ms/p/c/71EFDEE669E7495D/IQBxUKmHCQY7QZjJz1jrd390AZ-U2FjG7AX9UBWbP04Ot78?e=PFf0D0
+
 ### Principais módulos
 
 - [Login e acesso aos quatro perfis](https://www.figma.com/design/Tx6CN6BzyESDuAETHXmAOX?node-id=5-3)
